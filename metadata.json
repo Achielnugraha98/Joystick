@@ -1,0 +1,6 @@
+{
+  "name": "NexusMapper Pro",
+  "description": "Aplikasi Gamepad Keymapper canggih dengan kustomisasi tombol per game, Less Recoil (Anti-Recoil Engine), Smart Auto Aim Assist, Macro Sequence Editor, dan Cloud Sync.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
